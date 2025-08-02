@@ -1,0 +1,115 @@
+//javascript file
+let h1tag = React.createElement(
+    'h1',{
+        id:'id1'
+    },
+    "This is h1 tag"
+)
+
+let para=React.createElement(
+    'p',
+    {id:'id'},
+    "This paragraph"
+)
+
+let div =React.createElement(
+    'div',{
+        style:{color:'blueviolet'}
+    },
+    [h1tag,para]
+)
+
+
+
+let para2 =React.createElement(
+    'p',{
+        id:'id2',
+        style:{color:'yellowgreen'}
+        
+    },
+  " Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laborum quam, perspiciatis recusandae, et ducimus maxime libero id tempora hic quisquam vitae dignissimos at! Corrupti quasi modi aliquam incidunt quo sunt."
+
+)
+
+let h1tag2 = React.createElement(
+    'h1',{
+        style:{color:'red',backgroundColor:'lightgrey'}
+    },
+    "React js under div tag"
+)
+
+let div2=React.createElement(
+    'div',{
+
+    },
+    [para2,h1tag,h1tag2,para]
+)
+
+let val=document.getElementById('root');
+let dis=ReactDOM.createRoot(val);
+
+
+//html file
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+</head>
+
+<body>
+    <!-- <h1 id="myH1"></h1>
+    <p id="myP"></p>
+    <p id="p1"></p>
+    <p id="p2"></p>
+    <p id="p3"></p> -->
+    <!-- <label>username: </label>
+    <input id="mytext"><br>
+    <button id="mysubmit">submit</button>
+    <h1 id="hi">hello</h1>
+    <input type="text" name="username" value="John">
+    <input type="text" name="username" value="Doe">
+
+    <p>First paragraph</p>
+    <p>Second paragraph</p>
+    <h2 class="greeting">Hello</h2>
+    <p class="greeting">Welcome to JavaScript DOM!</p>
+    <p class="greeting">Have a nice day!</p> -->
+     <div id="root"></div>
+
+
+    <script src="index.js"></script>
+
+    <!-- <ul id="menu">
+        <li>home</li>
+        <li>about</li>
+        <li>blog</li>
+        <li>project</li> -->
+    </ul>
+    <script>
+    </script>
+
+
+</body>
+
+</html>
+<!-- 
+let elements = document.getElementsByClassName("greeting");
+        console.log("Number of elements:", elements.length);
+        for (let i = 0; i < elements.length; i++) {
+            console.log(elements[i].textContent);
+        }
+        for (let item of elements) {
+            item.style.color = "blue";
+        }
+        console.log(elements); -->
+<!-- let con=document.querySelector("#container");
+            console.log(con.parentNode); -->
+
+dis.render(div2);
